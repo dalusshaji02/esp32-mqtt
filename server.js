@@ -4,12 +4,14 @@ const mqtt = require("mqtt");
 
 const app = express();
 
-const MQTT_BROKER = "mqtt://broker.emqx.io";
 const MQTT_TOPIC = "vending/machine1";
 
-const client = mqtt.connect(MQTT_BROKER);
+const client = mqtt.connect("mqtts:bac52ee9268741faa10e325b47cbfb5f.s1.eu.hivemq.cloud:8883", {
+    username:"dalusshaji",
+    password:"Dalus@2002"
+});
 
-const WEBHOOK_SECRET = "YOUR_RAZORPAY_WEBHOOK_SECRET";
+const WEBHOOK_SECRET = "iamdalus";
 
 app.use(express.json());
 
